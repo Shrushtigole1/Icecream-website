@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sweet Scoop - Ice Cream</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            🍦 Sweet Scoop
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#flavors">Flavors</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="order-btn" onclick="orderNow()">
+            Order Now
+        </button>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="small-title">HAPPINESS IN EVERY SCOOP 🍨</span>
+
+            <h1>
+                Taste the Joy of
+                <span>Ice Cream!</span>
+            </h1>
+
+            <p>
+                Discover delicious flavors made to make
+                every moment a little sweeter.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#flavors" class="primary-btn">
+                    Explore Flavors
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=80"
+                alt="Delicious ice cream"
+            >
+
+        </div>
+
+    </section>
+
+
+    <!-- Flavors Section -->
+    <section class="flavors-section" id="flavors">
+
+        <div class="section-heading">
+
+            <span>OUR MENU</span>
+
+            <h2>Choose Your Favorite Flavor 🍦</h2>
+
+            <p>
+                From classic favorites to exciting new combinations,
+                there is something for everyone.
+            </p>
+
+        </div>
+
+
+        <div class="flavor-container">
+
+            <!-- Chocolate -->
+            <div class="flavor-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=600&q=80"
+                        alt="Chocolate ice cream"
+                    >
+
+                    <span class="price">₹120</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>🍫 Chocolate</h3>
+
+                    <p>
+                        Rich, creamy and full of delicious chocolate flavor.
+                    </p>
+
+                    <button onclick="addToCart('Chocolate')">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Strawberry -->
+            <div class="flavor-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1588258904842-b7b0b5c6a9e5?auto=format&fit=crop&w=600&q=80"
+                        alt="Strawberry ice cream"
+                    >
+
+                    <span class="price">₹110</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>🍓 Strawberry</h3>
+
+                    <p>
+                        Sweet and refreshing strawberry goodness in every bite.
+                    </p>
+
+                    <button onclick="addToCart('Strawberry')">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Vanilla -->
+            <div class="flavor-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=600&q=80"
+                        alt="Vanilla ice cream"
+                    >
+
+                    <span class="price">₹100</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>🍦 Vanilla</h3>
+
+                    <p>
+                        A timeless classic with a smooth and creamy taste.
+                    </p>
+
+                    <button onclick="addToCart('Vanilla')">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Mango -->
+            <div class="flavor-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=80"
+                        alt="Mango dessert"
+                    >
+
+                    <span class="price">₹130</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>🥭 Mango</h3>
+
+                    <p>
+                        Tropical mango flavor that tastes like summer.
+                    </p>
+
+                    <button onclick="addToCart('Mango')">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Mint -->
+            <div class="flavor-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=600&q=80"
+                        alt="Mint ice cream"
+                    >
+
+                    <span class="price">₹140</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>🌿 Mint Chocolate</h3>
+
+                    <p>
+                        Cool mint combined with delicious chocolate pieces.
+                    </p>
+
+                    <button onclick="addToCart('Mint Chocolate')">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Blueberry -->
+            <div class="flavor-card">
+
+                <div class="image-container">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=600&q=80"
+                        alt="Blueberry ice cream"
+                    >
+
+                    <span class="price">₹150</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <h3>🫐 Blueberry</h3>
+
+                    <p>
+                        A fruity and creamy treat packed with blueberry flavor.
+                    </p>
+
+                    <button onclick="addToCart('Blueberry')">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <div class="about-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=900&q=80"
+                alt="Ice cream"
+            >
+
+        </div>
+
+        <div class="about-content">
+
+            <span>WHY SWEET SCOOP?</span>
+
+            <h2>Made With Love, Served With Happiness ❤️</h2>
+
+            <p>
+                At Sweet Scoop, we believe ice cream is more than
+                just a dessert. It is a reason to smile, celebrate
+                and create beautiful memories.
+            </p>
+
+            <div class="features">
+
+                <div>
+                    <strong>🍓</strong>
+                    <p>Fresh Ingredients</p>
+                </div>
+
+                <div>
+                    <strong>🥛</strong>
+                    <p>Creamy & Delicious</p>
+                </div>
+
+                <div>
+                    <strong>❤️</strong>
+                    <p>Made With Love</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <div class="contact-box">
+
+            <span>GET IN TOUCH</span>
+
+            <h2>Ready For Your Next Scoop? 🍨</h2>
+
+            <p>
+                Visit us and discover your new favorite flavor.
+            </p>
+
+            <button onclick="orderNow()" class="primary-btn">
+                Order Your Ice Cream
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="logo">
+            🍦 Sweet Scoop
+        </div>
+
+        <p>
+            Making every day sweeter, one scoop at a time.
+        </p>
+
+        <div class="social">
+            Instagram &nbsp; | &nbsp;
+            Facebook &nbsp; | &nbsp;
+            Twitter
+        </div>
+
+        <p class="copyright">
+            © 2026 Sweet Scoop. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script>
+
+        function addToCart(flavor) {
+
+            alert(
+                "🍦 " + flavor +
+                " ice cream has been added to your cart!"
+            );
+
+        }
+
+
+        function orderNow() {
+
+            alert(
+                "🎉 Thank you for choosing Sweet Scoop! Your order is ready to be placed."
+            );
+
+        }
+
+    </script>
+
+</body>
+</html>
